@@ -73,6 +73,11 @@ orgs.newOrg('lfit-otterdoc-poc') {
       delete_branch_on_merge: false,
     },
 
+    orgs.newRepo('.github') {
+      description: 'Shared workflows for organization pull request checks',
+      allow_merge_commit: true,
+    },
+
     // Scratch repositories for testing Otterdog changes.
     orgs.newRepo('otterdog-test-repo') {
       description: 'Otterdog POC test repository',
