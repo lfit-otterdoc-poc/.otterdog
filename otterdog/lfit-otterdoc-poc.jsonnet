@@ -68,6 +68,9 @@ orgs.newOrg('lfit-otterdoc-poc') {
       description: 'Otterdog settings for this organization',
       allow_merge_commit: true,
       delete_branch_on_merge: false,
+      // New organizations start their own .otterdog repo from this one.
+      // The README lists what to change in the copy.
+      is_template: true,
     },
     orgs.newRepo('otterdog-config') {
       description: 'Central Otterdog configuration and LF-wide defaults',
