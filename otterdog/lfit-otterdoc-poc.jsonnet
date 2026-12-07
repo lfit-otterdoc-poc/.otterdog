@@ -31,8 +31,10 @@ local relengMembers = [
   'ModeSevenIndustrialSolutions',
   'askb',
   'eb-oss',
+  'keanjapesan',
   'tykeal',
   'vvalderrv',
+  'zxiiro',
 ];
 
 orgs.newOrg('lfit-otterdoc-poc') {
