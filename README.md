@@ -17,6 +17,13 @@ change to GitHub.
 The LF-wide defaults this file builds on live in
 [`otterdog-config`](https://github.com/lfit-otterdoc-poc/otterdog-config).
 
+## Shared pull request checks
+
+The org configuration declares a public `.github` repository to host
+shared workflows. Creating the repository does not enable any checks.
+The workflow files must exist on its default branch before a ruleset
+can require them.
+
 ## Status
 
 Proof of concept.
