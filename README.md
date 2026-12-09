@@ -49,8 +49,11 @@ the copy before you add the organization to Otterdog:
    organizations should copy this repo, not each other.
 6. Keep the `import` line unchanged. Every organization uses the same
    path to the LF defaults.
-7. Replace `lfit-otterdoc-poc` in the header comment, this README and
-   `AGENTS.md`.
+7. Replace organization-specific references to `lfit-otterdoc-poc`
+   in the header comment, this README and `AGENTS.md`. Keep both central
+   `otterdog-config` URLs in this README unchanged, including the
+   "Adding an organization" link below. The central configuration
+   repository stays in `lfit-otterdoc-poc`.
 
 Then follow "Adding an organization" in the
 [`otterdog-config` README](https://github.com/lfit-otterdoc-poc/otterdog-config#adding-an-organization).
