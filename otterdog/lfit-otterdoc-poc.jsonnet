@@ -39,6 +39,8 @@ local relengMembers = [
 
 orgs.newOrg('lfit-otterdoc-poc') {
   settings+: {
+    // Keep the enterprise security configuration as the default for new repos.
+    default_code_security_configurations_disabled: false,
     name: 'LF Release Engineering Otterdoc POC',
     description: 'Proof of concept for managing LF GitHub organizations with Otterdog',
     billing_email: 'agrimberg@linuxfoundation.org',
